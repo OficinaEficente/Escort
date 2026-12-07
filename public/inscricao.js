@@ -1,6 +1,6 @@
 const course = {
-  checkoutUrl: '',
-  atendeiaFormKey: '',
+  checkoutUrl: 'https://www.systemautoparts.com.br/curso-de-reparo-da-caixa-de-direcao-hidraulica-ford-escort/',
+  atendeiaFormKey: 'd9e0d9d6ead14e41920af2aa27fc01251ea25a57eef442',
   presentationUrl: '',
 };
 
